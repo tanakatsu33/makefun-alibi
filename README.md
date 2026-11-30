@@ -1,0 +1,5 @@
+[![make.fun · u-ronigrv-the-friday-afternoon-alibi-aa9a426d](https://make.fun/badge/u-ronigrv-the-friday-afternoon-alibi-aa9a426d.svg)](https://make.fun/bounty/u-ronigrv-the-friday-afternoon-alibi-aa9a426d?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-friday-afternoon-alibi-aa9a426d)
+[![rank](https://make.fun/badge/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/tanakatsu33/makefun-alibi/rank.svg)](https://make.fun/bounty/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-friday-afternoon-alibi-aa9a426d)
+[![reward](https://make.fun/badge/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/tanakatsu33/makefun-alibi/reward.svg)](https://make.fun/bounty/u-ronigrv-the-friday-afternoon-alibi-aa9a426d?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-friday-afternoon-alibi-aa9a426d)
+
+A Friday afternoon alibi one-liner entered in the make.fun bounty: production isn't down, it's just taking Friday off early with a traffic cone beside it. `main.ts` validates the line against the bounty spec and writes it to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (default `/output`).
